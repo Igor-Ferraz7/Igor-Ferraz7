@@ -1,9 +1,10 @@
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=FF79C6&width=520&lines=Ol%C3%A1%2C+mundo+%F0%9F%91%8B;Engenheiro+de+Software;act" alt="Olá, eu sou o Igor" />
+<a href="https://github.com/DenverCoder1/readme-typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=800&color=FF79C6&multiline=true&repeat=false&width=600&height=70&lines=Hello+World!+%F0%9F%96%96;I%27m+Igor+Ferraz%2C+Software+Engineer+%F0%9F%92%BB" alt="Hello World! 🖖 I'm Igor Ferraz, Software Engineer 💻" />
+</a>
 
 <img align="right" height="150" src="https://i.pinimg.com/originals/e4/d6/13/e4d613ee59e79b93e38ec2521cce19e4.gif" alt="gato digitando" />
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/Igor-Ferraz7/Igor-Ferraz7/stats-output/stats.svg" height="150" alt="GitHub stats" />
   <img src="https://raw.githubusercontent.com/Igor-Ferraz7/Igor-Ferraz7/languages-output/languages.svg" height="150" alt="Linguagens mais usadas" />
 </p>
 
