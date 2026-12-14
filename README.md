@@ -1,4 +1,4 @@
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=FF79C6&width=520&lines=Ol%C3%A1%2C+eu+sou+o+Igor+%F0%9F%91%8B;Engenheiro+de+Software;Java+%C2%B7+TypeScript+%C2%B7+React" alt="Olá, eu sou o Igor" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=FF79C6&width=520&lines=Ol%C3%A1%2C+mundo+%F0%9F%91%8B;Engenheiro+de+Software;act" alt="Olá, eu sou o Igor" />
 
 <img align="right" height="150" src="https://i.pinimg.com/originals/e4/d6/13/e4d613ee59e79b93e38ec2521cce19e4.gif" alt="gato digitando" />
 
